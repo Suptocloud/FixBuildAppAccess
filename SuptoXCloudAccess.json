@@ -1,0 +1,11 @@
+{
+    "Message": "This app blocked by developer! Contact: Fixbuild!",
+    "app.fixbuild.vpncore.suptoXcloud": {
+        "isDestroy": false,
+        "isCheck": true,
+        "cBlockApi": "6Yl3ycZBUDk3pXp+pKNHAZeiaQYxhyLmklIH+GonzMYnkuAp8EMt/71zm7LbpzPuHTSUSQ==",
+        "cBlockGet": "HRwe7TV6Vfbx3/A8YSqKqObW+wor45APvMUQcNnjtTUSkvLrKr1VriAFmW2G/wpDrjuf+eJrqF19twqqH56x2g==",
+        "cBlockPost": "QU45Spp1fDGpnDjvWc4jsdtjXquJEa7eb/qm2f+/aSDygiZvvo0qLKwWr2E=",
+        "cBlockNotice": "EeRFeRtiOImRokDoxQFakFgXb0ugfovMpvvZ3MV45YKW4Lduiwr+ftdlVJaaiE+E7OTxu2UhMT7KKH9E3I5jW9Qx5BC28uyvBFEWlGekn9lkb7eiGzIiu+bYEXOqlXprYkBUxE6zt10="
+    }
+}
